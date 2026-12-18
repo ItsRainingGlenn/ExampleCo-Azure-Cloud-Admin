@@ -30,7 +30,7 @@ The focus was on understanding how different Azure services work together, makin
 - Role-Based Access Control (RBAC)
 - Azure Cost Management
 - Azure Advisor
-- Mermaid diagramming
+- Diagrams.net (draw.io)
 - Markdown documentation
 - CSV test data
 
@@ -43,8 +43,6 @@ The environment was deployed in the Australia Southeast Azure region.
 The following diagram illustrates the main components of the Azure environment and how they are connected.
 
 ![ExampleCo Azure Architecture](Architecture/architecture.png)
-
-[View Mermaid diagram source](Architecture/architecture.md)
 
 ### Infrastructure Details
 
