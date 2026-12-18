@@ -159,7 +159,7 @@ Reviewed Azure Cost Analysis for the project resource group.
 
 No actual cost data was reported at the time of review. Therefore, the cost comparison uses estimated compute pricing rather than actual billed expenditure.
 
-Additional cost calculations and supporting evidence are available in the [Cost-Analysis folder](Cost-Analysis/Cost-comparison.txt).
+Additional cost calculations and supporting evidence are available in the [Cost-Analysis folder](Cost-Analysis/Cost-comparison.md).
 
 ## Testing Results
 
