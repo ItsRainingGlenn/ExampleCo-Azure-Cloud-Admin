@@ -203,4 +203,10 @@ The following screenshots demonstrate selected configuration and testing activit
 
 ![Azure Monthly Budget](Screenshots/14-monthly-budget-alert.png)
 
+### Azure Resource Dependencies
+
+Azure Resource Visualizer was used to inspect the deployed resources and their relationships.
+
+![Azure Resource Visualizer](Screenshots/24-Azure-Resource-Visualizer.png)
+
 Additional screenshots and supporting evidence are available in the Screenshots folder.
